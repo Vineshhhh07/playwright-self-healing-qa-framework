@@ -1,0 +1,66 @@
+{
+  "login.username": [
+    "[data-test='username']",
+    "#user-name",
+    "input[placeholder='Username']"
+  ],
+  "login.password": [
+    "[data-test='password']",
+    "#password",
+    "input[type='password']"
+  ],
+  "login.submit": [
+    "[data-test='login-button']",
+    "#login-button",
+    "input[type='submit']"
+  ],
+  "login.submit_stale_demo": [
+    "#deprecated-login-btn-v1",
+    "[data-test='login-button']",
+    "#login-button"
+  ],
+  "login.error": [
+    "[data-test='error']",
+    ".error-message-container h3"
+  ],
+  "inventory.add_backpack": [
+    "[data-test='add-to-cart-sauce-labs-backpack']",
+    "#add-to-cart-sauce-labs-backpack"
+  ],
+  "inventory.cart_badge": [
+    "[data-test='shopping-cart-badge']",
+    ".shopping_cart_badge"
+  ],
+  "inventory.cart_link": [
+    "[data-test='shopping-cart-link']",
+    ".shopping_cart_link"
+  ],
+  "checkout.start_btn": [
+    "[data-test='checkout']",
+    "#checkout"
+  ],
+  "checkout.first_name": [
+    "[data-test='firstName']",
+    "#first-name"
+  ],
+  "checkout.last_name": [
+    "[data-test='lastName']",
+    "#last-name"
+  ],
+  "checkout.postal_code": [
+    "[data-test='postalCode']",
+    "#postal-code"
+  ],
+  "checkout.continue_btn": [
+    "[data-test='continue']",
+    "#continue"
+  ],
+  "checkout.finish_btn": [
+    "[data-test='finish']",
+    "#finish"
+  ],
+  "checkout.complete_header": [
+    "[data-test='complete-header']",
+    ".complete-header"
+  ]
+}
