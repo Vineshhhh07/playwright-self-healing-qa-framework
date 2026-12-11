@@ -1,5 +1,7 @@
 # Playwright Self-Healing QA Automation Framework
 
+[![Playwright QA Suite CI](https://github.com/Vineshhhh07/playwright-self-healing-qa-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/Vineshhhh07/playwright-self-healing-qa-framework/actions/workflows/ci.yml)
+
 An end-to-end **UI + REST API** test automation framework built with **Python, Playwright, Pytest, and SQLite**, featuring externalized **self-healing locators**, **optional AI failure diagnostics (Gemini API)**, and **GitHub Actions CI**.
 
 ## Key Features
@@ -13,20 +15,20 @@ An end-to-end **UI + REST API** test automation framework built with **Python, P
 ## Project Structure
 ```text
 playwright-self-healing-qa-framework/
-├── .github/workflows/ci.yml   # GitHub Actions CI pipeline
-├── pages/                     # Page Object Model classes
-│   ├── base_page.py
-│   ├── login_page.py
-│   └── checkout_page.py
-├── tests/
-│   ├── test_ui_checkout.py    # E2E UI + self-healing recovery tests
-│   └── test_api_crud.py       # REST API CRUD, schema & latency tests
-├── utils/
-│   ├── self_healer.py         # Fallback locator resolver + AI triage hook
-│   └── db_logger.py           # SQLite test-run & healing audit tracker
-├── conftest.py                # Pytest fixtures, failure screenshots & hooks
-├── selectors.json             # Externalized locator registry
-└── requirements.txt
+â”œâ”€â”€ .github/workflows/ci.yml   # GitHub Actions CI pipeline
+â”œâ”€â”€ pages/                     # Page Object Model classes
+â”‚   â”œâ”€â”€ base_page.py
+â”‚   â”œâ”€â”€ login_page.py
+â”‚   â””â”€â”€ checkout_page.py
+â”œâ”€â”€ tests/
+â”‚   â”œâ”€â”€ test_ui_checkout.py    # E2E UI + self-healing recovery tests
+â”‚   â””â”€â”€ test_api_crud.py       # REST API CRUD, schema & latency tests
+â”œâ”€â”€ utils/
+â”‚   â”œâ”€â”€ self_healer.py         # Fallback locator resolver + AI triage hook
+â”‚   â””â”€â”€ db_logger.py           # SQLite test-run & healing audit tracker
+â”œâ”€â”€ conftest.py                # Pytest fixtures, failure screenshots & hooks
+â”œâ”€â”€ selectors.json             # Externalized locator registry
+â””â”€â”€ requirements.txt
 ```
 
 ## Quick Start
@@ -44,4 +46,4 @@ pytest -v -s --headed
 ```
 
 ## Author
-**Vinesh Tiwari** — Software QA Engineer (5+ YOE) | Manual, API, SQL & Playwright Automation
+**Vinesh Tiwari** â€” Software QA Engineer (5+ YOE) | Manual, API, SQL & Playwright Automation
